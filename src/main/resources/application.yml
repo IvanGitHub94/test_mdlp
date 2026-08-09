@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: mdlp-auth-example
+
+mdlp:
+  api:
+    base-url: https://api.sb.mdlp.crpt.ru
+    version: api/v1
+    client-id: 7df0d06f-6510-44fe-a378-76cb53e2605f
+    client-secret: 49781b3a-19d5-4ad7-b1b6-abb57e598d41
+    user-id: user
+    auth-type: PASSWORD
+    password: password123
+  demo:
+    enabled: true
