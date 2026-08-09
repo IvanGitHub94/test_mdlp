@@ -53,7 +53,15 @@ public class MdlpAuthorizationService {
     }
 
     public void logout(SessionToken sessionToken) {
-        authClient.logout(sessionToken.getValue());
+        if (sessionToken == null) {
+            throw new MdlpAuthException("Session token is required for logout");
+        }
+        logout(sessionToken.getValue());
+    }
+
+    public void logout(String token) {
+        requireNotBlank(token, "Session token is required for logout");
+        authClient.logout(token.trim());
     }
 
     private TokenRequest createTokenRequest(String code, AuthType authType) {

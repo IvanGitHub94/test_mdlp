@@ -264,7 +264,13 @@ REST-проверка после запуска:
 
 ```shell
 curl -X POST http://localhost:8080/demo/mdlp/auth/token
+
+curl -X POST http://localhost:8080/demo/mdlp/auth/logout ^
+  -H "Authorization: token <token_from_previous_response>"
 ```
+
+Для logout нужен уже полученный токен в заголовке `Authorization: token <token>`.
+
 
 При включенном demo-runner приложение сразу на старте делает авторизацию (класс AuthDemoRunner).
 Отключить консольный demo-runner можно настройкой:
