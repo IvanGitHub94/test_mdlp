@@ -1,0 +1,4 @@
+mdlp:
+  api:
+    environment: sandbox
+    base-url: https://api.sb.mdlp.crpt.ru

@@ -1,0 +1,4 @@
+mdlp:
+  api:
+    environment: prod
+    base-url: https://api.mdlp.crpt.ru
